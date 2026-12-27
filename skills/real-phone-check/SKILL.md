@@ -9,7 +9,7 @@ A page can look right in a desktop browser and still not work under a thumb: som
 
 ## Check a page
 
-1. **The page needs a public address.** The phone can't see `localhost`. For a page on this machine, a tunnel gives it one, for example `cloudflared tunnel --url http://localhost:3000`. Anyone who has that address can open the page while the tunnel runs, so ask the person you work for before you open it, and close it afterwards.
+1. **The page needs a public address.** The phone can't see `localhost`. A preview deployment has one, and so has a tunnel to this machine. Anyone who has the address can open the page, so ask the person you work for before you make it public, and close a tunnel afterwards.
 2. **Choose the errand most people would come for,** in a visitor's words and with what a visitor would know: "Book a table for two on Friday evening", not "Test the booking form".
 3. **Call `check_website`** with `url` and `errand`. It takes five to fifteen minutes. Go on with other work, and call `get_check` with the `id` until `status` is `done` or `failed`.
 4. **Read `visit.outcome` first.**
