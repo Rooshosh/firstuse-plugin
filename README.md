@@ -10,37 +10,26 @@ It looks for what is easy to miss in a desktop browser: a button with something 
 
 It can also call a voice agent. An AI caller pauses, interrupts and stands in a noisy café, and you hear where the agent cuts in, waits too long or gets a number wrong.
 
-Examples, all of them real visits: https://firstuse.dev/examples
+Examples, all of them real visits: [firstuse.dev/examples](https://firstuse.dev/examples)
 
 ## Set it up
 
-**Claude Code**
-
-```
-claude plugin marketplace add Rooshosh/firstuse-plugin
-claude plugin install firstuse@firstuse
-```
-
-Then type `/mcp`, choose firstuse and sign in.
-
-**Everything else that speaks MCP:** the server is at `https://firstuse.dev/mcp`. Codex, Cursor (now Grok Build) and Claude's own apps are on https://firstuse.dev/docs.
+How to add it to Claude Code, Codex, Cursor (now Grok Build) and Claude's own apps: [firstuse.dev/docs](https://firstuse.dev/docs). You sign in once, with your email address.
 
 ## Use it
 
-Ask for it: "Send First Use's visitor to our booking page and fix what it finds." Or let the agent think of it by itself, with one line in `CLAUDE.md` or `AGENTS.md`:
-
-> Before you say a web page is finished, send First Use's visitor to its public address with the errand most people would come for, and fix every problem it reports.
+Ask for it: "Send First Use's visitor to our booking page and fix what it finds." The skill in this plugin also tells the agent to think of it before it says that a page is finished.
 
 ## What it costs
 
-Signing in makes an account with three free checks. After that you buy checks in packs, paid once, without a subscription: https://firstuse.dev/pricing. A check that can't be finished costs nothing.
+Signing in makes an account with three free checks. After that you buy checks in packs, paid once, without a subscription. The prices are on [firstuse.dev/pricing](https://firstuse.dev/pricing). A check that can't be finished costs nothing.
 
 ## Good to know
 
 - The page needs a public address. For one on your own machine, open a tunnel first.
 - The visitor uses the page for real. First Use tries to hold back whatever looks like an order, a booking or a form, but no such net is perfect. If a real order would be a problem, use a test page.
 - Anyone who has the address of a report can open it.
-- What is stored, where and for how long: https://firstuse.dev/privacy
+- What is stored, where and for how long: [firstuse.dev/privacy](https://firstuse.dev/privacy)
 
 Questions: hello@firstuse.dev
 

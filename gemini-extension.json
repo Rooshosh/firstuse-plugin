@@ -1,6 +1,6 @@
 {
   "name": "firstuse",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Before your agent says a web page is finished, an AI visitor tries it on a real iPhone. You get the film, what was in the way and how to fix it. Also calls voice agents.",
   "mcpServers": {
     "firstuse": {
