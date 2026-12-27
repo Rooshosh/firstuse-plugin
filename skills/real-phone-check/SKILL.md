@@ -32,4 +32,4 @@ A page can look right in a desktop browser and still not work under a thumb: som
 
 `check_voice_assistant` rings an ElevenLabs agent, or a server that speaks the OpenAI Realtime protocol. An AI caller pauses in the middle of a sentence, reads out a number slowly, interrupts and stands in a noisy café. You get the recording, what was said and where it went wrong. It takes a few minutes and costs one check.
 
-Ask first: the agent's provider bills its owner for the call, and tools on the agent's server can really run. If the server needs a secret, make a short-lived one and send it as `token`. Never send a permanent key.
+Ask first: the agent's provider bills its owner for the call, and tools on the agent's server can really run. Only an agent that is open to everybody can be called this way: never pass on a key or an address with a secret in it.
