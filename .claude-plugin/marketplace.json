@@ -1,0 +1,15 @@
+{
+  "name": "firstuse",
+  "owner": {
+    "name": "First Use",
+    "email": "hello@firstuse.dev"
+  },
+  "metadata": { "description": "The First Use plugin" },
+  "plugins": [
+    {
+      "name": "firstuse",
+      "source": "./",
+      "description": "Before your agent says a web page is finished, an AI visitor tries it on a real iPhone. You get the film, what was in the way and how to fix it. Also calls voice agents."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "firstuse": {
+      "type": "http",
+      "url": "https://firstuse.dev/mcp"
+    }
+  }
+}

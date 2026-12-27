@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "firstuse",
+  "version": "1.0.0",
+  "description": "Before your agent says a web page is finished, an AI visitor tries it on a real iPhone. You get the film, what was in the way and how to fix it. Also calls voice agents.",
+  "author": {
+    "name": "First Use",
+    "email": "hello@firstuse.dev",
+    "url": "https://firstuse.dev"
+  },
+  "homepage": "https://firstuse.dev/docs",
+  "repository": "https://github.com/Rooshosh/firstuse-plugin",
+  "license": "MIT",
+  "keywords": [
+    "testing",
+    "iphone",
+    "safari",
+    "mobile-web",
+    "usability",
+    "voice-agents",
+    "mcp"
+  ]
+}
